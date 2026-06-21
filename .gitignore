@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+easycar-backend/node_modules/
+
+# ML
+ml-service/venv/
+__pycache__/
+
+# builds
+dist/
+.expo/
+
+# logs
+*.log
+
+# env files
+.env
+
+# backups
+*.zip
